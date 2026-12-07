@@ -1,0 +1,8 @@
+{
+  "name": "خط الشمال — هجرة الإوز الثلجي | Northline Migration",
+  "description": "تجربة تفاعلية ثلاثية الأبعاد باللغة العربية وبخط الرقعة الاحترافي تتبع هجرة الإوز الثلجي، مع متجر متكامل للمطبوعات ومعدات الرصد الشتوية بأسعار الجنيه المصري وخيارات دفع محلية متنوعة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
